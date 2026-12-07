@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Cup — Night League Soccer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1020; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 133.33vh); aspect-ratio: 8 / 5; }
+  canvas { width: 100%; height: 100%; display: block; background: #1d7a3a; cursor: crosshair; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 6px; text-align: center;
+    font: 12px/1.4 system-ui, sans-serif; color: rgba(255,255,255,.55);
+    pointer-events: none; letter-spacing: .02em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">WASD / arrows move &nbsp;·&nbsp; SPACE hold &amp; release to shoot &nbsp;·&nbsp; X pass &nbsp;·&nbsp; SHIFT sprint &nbsp;·&nbsp; CLICK shoot at point &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
